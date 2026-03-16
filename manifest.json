@@ -1,0 +1,9 @@
+{
+  "id": "image-lightbox",
+  "name": "Image Lightbox",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Click note images to open a zoomable lightbox viewer.",
+  "author": "OpenAI",
+  "isDesktopOnly": false
+}
